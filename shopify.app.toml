@@ -1,0 +1,24 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "25471be4b693e6c3bf238c5c225b831d"
+name = "hello_world"
+application_url = "https://unpartizan-subgular-earnest.ngrok-free.dev"
+embedded = true
+
+[build]
+automatically_update_urls_on_dev = true
+
+[webhooks]
+api_version = "2026-04"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "write_products,read_orders,write_orders,customer_read_customers, read_customers, write_customers, customer_write_customers, customer_write_orders, customer_read_orders,write_content,read_content,write_online_store_pages"
+
+[auth]
+redirect_urls = [ 
+    "https://unpartizan-subgular-earnest.ngrok-free.dev/api/auth",
+    "https://unpartizan-subgular-earnest.ngrok-free.dev/api/auth/callback",
+    "https://unpartizan-subgular-earnest.ngrok-free.dev/api/auth/callback",
+    "https://unpartizan-subgular-earnest.ngrok-free.dev/auth/shopify/callback"
+    ]
